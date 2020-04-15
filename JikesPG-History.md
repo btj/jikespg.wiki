@@ -1,0 +1,3 @@
+- 2017-04-15: [Dave Shields creates GitHub repository `daveshields/jikespg`](https://github.com/daveshields/jikespg)
+- 2005-02-21: [Chris Abbey announces Jikes migration to SourceForge.net](https://lwn.net/Articles/125803/)
+- 2005-01-14: [SourceForge.net project `jikes` (IBM Jikes Compiler for the Java Language) created](https://sourceforge.net/projects/jikes/)
